@@ -1,18 +1,14 @@
 #include<iostream>
 using namespace std;
 int main(){
-    int n, j=0;
+    int n,i,j;
     cin >> n;
-    
-    for (int i=0;i<n*n;i++){
-
-        cout << "*";
-        j++;
-
-        if (j == n){
-            cout << "\n";
-            j = 0;    
-        }  
+    for(i=0;i<n;i++){
+        for(j=0;j<n;j++){
+            cout << "* " ;
+        }
+        cout << "\n" ;
     }
+    
     return 0;
 }
